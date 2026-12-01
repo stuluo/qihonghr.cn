@@ -662,10 +662,6 @@ export default function App() {
               >
                 粤ICP备2026192983号
               </a>
-              <span aria-hidden="true" className="text-stone-300">
-                ·
-              </span>
-              <span>GitHub Pages 静态托管</span>
             </div>
           </div>
         </div>
