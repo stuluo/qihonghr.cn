@@ -120,7 +120,7 @@ export default function App() {
             }}
             className="font-editorial text-xl font-semibold tracking-tight text-stone-900 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#14532D] rounded"
           >
-            物序笔记
+            个人库存管理小工具
           </a>
 
           {/* 区域 2：4 个简洁单行导航链接 */}
@@ -595,7 +595,7 @@ export default function App() {
           <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
               <div className="md:col-span-4">
-                <p className="text-xs font-medium text-[#14532D] mb-2">关于物序笔记</p>
+                <p className="text-xs font-medium text-[#14532D] mb-2">关于个人库存管理小工具</p>
                 <h2 className="font-editorial text-2xl font-semibold text-stone-900 text-balance">
                   为什么搭建这样一个静态知识站？
                 </h2>
@@ -621,7 +621,7 @@ export default function App() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-stone-200/80">
             <div>
               <div className="font-editorial text-base font-semibold text-stone-900">
-                物序笔记 · qihonghr.cn
+                个人库存管理小工具 · qihonghr.cn
               </div>
               <p className="text-xs text-stone-500 mt-1">
                 个人物品库存管理知识整理、工具使用心得与实践记录
@@ -651,7 +651,7 @@ export default function App() {
 
           <div className="pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-stone-500">
             <div>
-              © 2026 齐鸿个人知识库（qihonghr.cn）· 版权所有
+              © 2026 个人库存管理小工具（qihonghr.cn）· 版权所有
             </div>
             <div className="flex flex-wrap items-center gap-3">
               <a
